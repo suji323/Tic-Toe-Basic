@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# Tic-Toe-Basic
+Tic Tac Toe is a simple two-player game played on a 3×3 grid. Players take turns marking X or O in empty cells. The goal is to get three in a row—horizontally, vertically, or diagonally. If all cells fill without a winner, the game ends in a draw.
+>>>>>>> 75a2a696a377597c31a8fb05b7d268bc7dfe8ca8
